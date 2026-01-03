@@ -1,0 +1,6 @@
+name,category,sku,price,description,health_benefits,processing_method,persona_fit
+A2 Gir Cow Ghee 500ml,Ghee,SKU001,599,Premium A2 ghee from Gir cows,"[""digestive health"", ""immunity boost"", ""joint health""]",Traditional Bilona,"{""P1"": 0.9, ""P2"": 0.8, ""P5"": 0.95}"
+Pure Desi Ghee 1L,Ghee,SKU002,999,Traditional cow ghee,"[""heart health"", ""brain function""]",Traditional,"{""P1"": 0.85, ""P3"": 0.9}"
+Premium Ghee Gift Set,Gift Sets,SKU003,2499,Luxury ghee collection for gifting,"[""traditional wellness""]",Artisanal,"{""P4"": 0.95, ""P2"": 0.7}"
+A2 Buffalo Ghee 500ml,Ghee,SKU004,499,Rich buffalo ghee,"[""energy"", ""strength""]",Traditional,"{""P3"": 0.85, ""P1"": 0.7}"
+Bilona Ghee 250ml,Ghee,SKU005,399,Small batch Bilona method ghee,"[""authentic taste"", ""digestive aid""]",Bilona,"{""P5"": 0.9, ""P2"": 0.8}"

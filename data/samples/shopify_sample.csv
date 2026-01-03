@@ -1,0 +1,6 @@
+email,phone,order_date,total_amount,products,status,name
+priya.sharma@email.com,+919876543210,2024-01-15,2500,"[{""name"": ""A2 Ghee 500ml"", ""id"": ""prod1""}]",completed,Priya Sharma
+rajesh.kumar@email.com,+919876543211,2024-01-20,1800,"[{""name"": ""Gir Cow Ghee 1L"", ""id"": ""prod2""}]",completed,Rajesh Kumar
+anita.verma@email.com,+919876543212,2024-01-22,3500,"[{""name"": ""A2 Ghee Gift Set"", ""id"": ""prod3""}]",completed,Anita Verma
+suresh.patel@email.com,+919876543213,2024-01-25,1200,"[{""name"": ""Pure Ghee 500ml"", ""id"": ""prod4""}]",completed,Suresh Patel
+kavita.singh@email.com,+919876543214,2024-01-28,4500,"[{""name"": ""Premium Ghee Collection"", ""id"": ""prod5""}]",completed,Kavita Singh

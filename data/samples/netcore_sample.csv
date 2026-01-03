@@ -1,0 +1,6 @@
+email,phone,campaign_id,campaign_name,action,channel,timestamp
+priya.sharma@email.com,+919876543210,camp_001,New Year Sale,sent,whatsapp,2024-01-10 09:00:00
+priya.sharma@email.com,+919876543210,camp_001,New Year Sale,opened,whatsapp,2024-01-10 09:15:00
+rajesh.kumar@email.com,+919876543211,camp_001,New Year Sale,sent,whatsapp,2024-01-10 09:00:00
+anita.verma@email.com,+919876543212,camp_002,Premium Launch,sent,whatsapp,2024-01-15 10:00:00
+anita.verma@email.com,+919876543212,camp_002,Premium Launch,clicked,whatsapp,2024-01-15 10:30:00

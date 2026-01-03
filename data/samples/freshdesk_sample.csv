@@ -1,0 +1,4 @@
+email,phone,ticket_id,subject,status,priority,category,created_at
+priya.sharma@email.com,+919876543210,TK001,Question about A2 certification,resolved,low,product_inquiry,2024-01-12 14:30:00
+rajesh.kumar@email.com,+919876543211,TK002,Delivery delay,resolved,high,delivery,2024-01-18 16:20:00
+suresh.patel@email.com,+919876543213,TK003,Product quality concern,open,medium,quality,2024-01-26 11:45:00
